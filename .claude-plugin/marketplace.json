@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "safe-retry",
+  "version": "1.0.0",
+  "description": "Stop your agent sending the same thing twice after a timeout: read the destination back before any resend.",
+  "owner": {
+    "name": "moxclaw"
+  },
+  "plugins": [
+    {
+      "name": "safe-retry",
+      "description": "Stop your agent sending the same thing twice after a timeout: read the destination back before any resend.",
+      "version": "1.0.0",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

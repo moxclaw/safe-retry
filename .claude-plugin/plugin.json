@@ -1,0 +1,16 @@
+{
+  "name": "safe-retry",
+  "description": "Stop your agent sending the same thing twice after a timeout: read the destination back before any resend.",
+  "version": "1.0.0",
+  "author": {
+    "name": "moxclaw"
+  },
+  "homepage": "https://github.com/moxclaw/safe-retry",
+  "repository": "https://github.com/moxclaw/safe-retry",
+  "license": "MIT",
+  "keywords": [
+    "retry",
+    "idempotency",
+    "agents"
+  ]
+}
